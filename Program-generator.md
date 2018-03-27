@@ -50,7 +50,13 @@ In this way, it matters less where the other object is.
 Similarly, the object's trajectory is specified relative to the other object.
 This allows us to capture motions where the trajectory is important, such as stirring motions.
 
-
+When one object is being held and the other is stationary, the stationary object is the "target" object.
+The held object's pose is defined relative to the target.
+However, if both objects are being held, then it is not clear which is the target.
+We do not address this and simply do not support scenarios where the person simultaneously moves two objects toward each other.
+Instead, we assume that one object is mostly stationary and is only being held for stabilization. 
+For example, a person may hold a bowl with one hand while stirring it with a spatula.
+Whichever object has the shorter trajectory length while the objects are close together is the target.
 
 ## Releasing an object
 If, during a demonstration, the person let go of an object far from other objects (e.g., a person pours a cup into a bowl, then places the cup back down somewhere on the table), then it is not clear where the object should move to.
