@@ -1,6 +1,6 @@
 - [x] Move an object to a new position
 - [x] Move an object next to another object
-- [ ] Move object 1 next to object 2 while stabilizing object 2
+- [x] Move object 1 next to object 2 while stabilizing object 2
 - [ ] Pour object 1 into object 2
 - [ ] Pick up object 1 and stir object 2 with object 1
 - [ ] Move object 2 to a new position, then stir with object 1
