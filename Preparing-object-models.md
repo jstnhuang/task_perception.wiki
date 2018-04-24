@@ -1,0 +1,11 @@
+# Blender
+- Using a high-resolution mesh is fine, since we do not need real-time performance during annotation
+- Load the mesh in Blender as an STL (File -> Import...)
+- Reposition and reorient the object so that the origin is at the bottom center of the object, the x direction points in the "shorter" direction of the object, and z points out.
+- Helpful Blender tools:
+  - Set the 3D cursor to the origin: Shift+S -> Cursor to Center
+  - Tools -> Set Origin -> Origin to 3D cursor
+  - Next to "Object Mode" in the bottom panel, choose either the arrow or the arc to translate/rotate the object
+  - Numeric values for translation and rotation can be typed in the right panel under the Object menu (orange cube icon)
+- Apply the transformation: (Bottom panel) Object->Apply->Location and Object->Apply->Rotation
+- Export as OBJ. Before exporting be sure to select "X axis" forward and "Z axis" up
