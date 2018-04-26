@@ -1,8 +1,9 @@
 - [x] Move an object to a new position
 - [x] Move an object next to another object
 - [x] Move object 1 next to object 2 while stabilizing object 2
-- [ ] Pour object 1 into object 2
-- [ ] Pick up object 1 and stir object 2 with object 1
-- [ ] Move object 2 to a new position, then stir with object 1
-- [ ] Stack object 1 on top of object 2
-- [ ] Arrange 3 objects into a set configuration
+- [x] Pour object 1 into object 2
+- [ ] Drop an item into another
+- [ ] Stacking
+- [ ] Stirring
+- [ ] Arrange a cup and bowl around a plate
+- [ ] Pour object 1 into a skillet while stirring with object 2
