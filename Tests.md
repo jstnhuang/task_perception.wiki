@@ -6,4 +6,5 @@
 - [ ] Stacking
 - [ ] Stirring
 - [ ] Arrange a cup and bowl around a plate
+- [ ] Arrange a cup and bowl on a table
 - [ ] Pour object 1 into a skillet while stirring with object 2
