@@ -7,3 +7,4 @@
 - [ ] Stirring
 - [ ] Arrange a cup and bowl around a plate
 - [ ] Pour object 1 into a skillet while stirring with object 2
+- [ ] Remove an object from a holster before using it
