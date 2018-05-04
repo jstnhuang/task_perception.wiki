@@ -3,8 +3,7 @@
 - [x] Move object 1 next to object 2 while stabilizing object 2
 - [x] Pour object 1 into object 2
 - [x] Drop an item into another
-- [ ] Stacking
+- [x] Stacking
 - [ ] Stirring
 - [ ] Arrange a cup and bowl around a plate
-- [ ] Arrange a cup and bowl on a table
 - [ ] Pour object 1 into a skillet while stirring with object 2
