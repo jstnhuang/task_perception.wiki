@@ -9,3 +9,4 @@
 - [x] Pour object 1 into a skillet while stirring with object 2
 - [ ] Remove an object from a holster before using it
 - [ ] Unstacking?
+- [ ] Scrubbing
