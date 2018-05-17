@@ -10,3 +10,4 @@
 - [ ] Remove an object from a holster before using it
 - [ ] Unstacking?
 - [ ] Scrubbing
+- [ ] "Open a drawer" or bring a box closer and put something inside
