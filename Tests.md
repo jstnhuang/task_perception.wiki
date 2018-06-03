@@ -7,6 +7,6 @@
 - [x] Stirring
 - [x] Arrange a cup and bowl around a plate
 - [x] Pour object 1 into a skillet while stirring with object 2
-- [ ] Unstacking?
+- [x] Unstacking
 - [ ] Scrubbing
 - [ ] Remove an object from a holster before using it
